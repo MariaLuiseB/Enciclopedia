@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enciclopédia HTML e CSS - Elementos Básicos</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#html-section">HTML</a></li>
+                <li><a href="#css-section">CSS</a></li>
+                <li><a href="#sinalizador-important">Important</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Enciclopédia HTML</h1>
+        <section id="html-section">
+        <h2>Elementos HTML</h2>
+        <div class="elemento">
+            <div class="nome-elemento">&lt;a&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;a&gt; (ou elemento âncora), com seu atributo href, cria um hiperlink para páginas da
+                Web, arquivos,
+                endereços de e-mail, locais na mesma página ou qualquer outra coisa que um URL possa endereçar.
+                O conteúdo de cada um deve indicar o destino do link.
+            </div>
+
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">href</span> — A URL para a qual o hiperlink aponta.
+                <div class="descricao"> Exemplos de esquemas de URL:
+                    <ul>
+                        <li>Números de telefone com URL's <span class="atributo-elemento">tel:</span></li>
+                        <li>Endereços de e-mail com URL's <span class="atributo-elemento">mailto:</span></li>
+                        <li>Mensagens de texto SMS com URL's <span class="atributo-elemento">sms:</span></li>
+                    </ul>
+                </div>
+
+                <div class="descricao"> Outros recursos de URL podem localizar partes específicas:
+                    <ul>
+                        <li>Seções de uma página com fragmentos de documento</li>
+                        <li>Partes de texto específicas com fragmentos de texto</li>
+                        <li>Partes de arquivos de mídia com fragmentos de mídia</li>
+                    </ul>
+                </div>
+
+
+                <span class="atributo-elemento">target</span> — Onde exibir o URL vinculado:
+                <div class="descricao">
+                    <ul>
+                        <li>_blank: nova aba ou janela</li>
+                        <li>_parent: contexto de navegação pai</li>
+                        <li>_top: contexto de navegação mais alto</li>
+                        <li>_unfencedTop: usado para atravessar além da raiz do quadro cercado</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Quando quiser criar um link para outro site, página interna, e-mail ou número de telefone.</p>
+            </div>
+
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;p&gt;Este é um parágrafo com um &lt;a href="https://www.google.com"&gt;link para o Google&lt;/a&gt;.&lt;/p&gt;
+                </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;blockquote&gt;</div>
+            <div class="descricao"> Indica que o texto delimitado é uma citação estendida. Normalmente, isso é
+                renderizado visualmente por recuo.</div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">cite</span>
+                <div class="descricao">
+                    Uma URL que designa um documento ou mensagem de origem para as
+                    informações citadas. Este atributo destina-se a apontar para informações que explicam o
+                    contexto ou a referência para a citação.
+                </div>
+            </div>
+
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Quando quiser criar uma citação.</p>
+            </div>
+
+            <div class="exemplo">
+                <code>
+                &lt;blockquote cite="https://www.huxley.net/bnw/four.html"&gt;
+                &lt;p&gt;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Words can be like X-rays, if you use them 
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;properly—they'll go through anything. You 
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;read and yo're pierced.<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                &nbsp;&nbsp;&lt;/blockquote&gt;<br>
+                </code>
+            </div>
+
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;p&gt;</div>
+            <div class="descricao"> Representa um parágrafo. Os parágrafos geralmente são representados em mídia visual
+                como blocos de texto separados de blocos adjacentes por linhas em branco e/ou recuo de primeira linha,
+                mas os parágrafos HTML podem ser qualquer agrupamento estrutural de conteúdo relacionado, como imagens
+                ou campos de formulário.</div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">style</span>
+                <div class="descricao">
+                    Contém declarações de estilo CSS a serem aplicadas ao elemento. Observe que é recomendado que os
+                    estilos sejam definidos em um arquivo ou arquivos separados. Esse atributo e o elemento
+                    &lt;style&gt; têm principalmente a finalidade de permitir um estilo rápido, por exemplo, para fins
+                    de teste.
+                </div>
+
+                <span class="atributo-elemento">id</span>
+                <div class="descricao">
+                    Define um identificador (ID) que deve ser exclusivo em todo o documento. O objetivo do atributo ID é
+                    identificar um único elemento ao vincular (usando um identificador de fragmento), script ou estilo
+                    (com CSS).
+                </div>
+
+                <span class="atributo-elemento"> class</span>
+                <div class="descricao">
+                    Uma lista separada por espaços das classes do elemento. As classes permitem que CSS e JavaScript
+                    selecionem e acessem elementos específicos por meio dos seletores de classe ou funções como o método
+                    Document.getElementsByClassName().
+                </div>
+            </div>
+
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Quando quiser criar um link para outro site, página interna, e-mail ou número de telefone.</p>
+            </div>
+
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;p&gt;Este é um parágrafo .&lt;/p&gt;
+                </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;img&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;img&gt; representa uma imagem incorporada ao documento. Ele não possui tag de
+                fechamento e deve indicar a fonte da imagem através do atributo <code>src</code>.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">src</span>
+                <div class="descricao"> URL da imagem a ser exibida.</div>
+                <span class="atributo-elemento">alt</span>
+                <div class="descricao"> Texto alternativo que descreve a imagem para leitores de tela ou quando a imagem
+                    não carrega.</div>
+                <span class="atributo-elemento">width</span>
+                <div class="descricao">Largura da imagem (pixels).</div>
+                <span class="atributo-elemento">height</span>
+                <div class="descricao"> Altura da imagem (pixels).</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Quando quiser inserir uma imagem fixa ou decorativa em seu conteúdo.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+            &nbsp;&nbsp;&lt;img src="paisagem.jpg" alt="Montanhas ao amanhecer" width="600" height="400"&gt;
+        </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;ul&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;ul&gt; cria uma lista não ordenada. Seus itens são definidos com &lt;li&gt; e
+                geralmente exibidos com marcadores.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">type</span>
+                <div class="descricao">(legado) Define o estilo do marcador (círculo, quadrado, etc.).</div>
+                <span class="atributo-elemento">compact</span>
+                <div class="descricao">(obsoleto) Indicava apresentação mais compacta da lista.</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Quando quiser agrupar itens em uma lista sem impor uma ordem numérica.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+            &nbsp;&nbsp;&lt;ul&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Item 1&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Item 2&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Item 3&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;/ul&gt;
+            </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;li&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;li&gt; define um item dentro de listas ordenadas (&lt;ol&gt;), não ordenadas
+                (&lt;ul&gt;) ou de descrição (&lt;menu&gt;).
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">value</span>
+                <div class="descricao">(em ol) Define o valor inicial de numeração para o item.</div>
+                <span class="atributo-elemento">type</span>
+                <div class="descricao">(em ol legados) Define o estilo de numeração.</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Dentro de &lt;ul&gt;, &lt;ol&gt; ou &lt;menu&gt; para listar cada elemento.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;ol&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;li value="5"&gt;Item inicial no 5&lt;/li&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Item 6&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;/ol&gt;
+                </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;button&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;button&gt; cria um botão clicável, que pode disparar ações em formulários ou
+                scripts.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">type</span>
+                <div class="descricao">Define o comportamento: <code>button</code> (padrão), <code>submit</code> (envia
+                    formulário), <code>reset</code> (limpa formulário).</div>
+                <span class="atributo-elemento">disabled</span>
+                <div class="descricao">Quando presente, desabilita o botão.</div>
+                <span class="atributo-elemento">name</span>
+                <div class="descricao">Nome do controle de formulário.</div>
+                <span class="atributo-elemento">value</span>
+                <div class="descricao">Valor enviado com o formulário.</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Para acionar ações, enviar ou resetar formulários, ou disparar scripts.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;button type="submit"&gt;Enviar&lt;/button&gt;
+                </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;form&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;form&gt; representa uma seção de documento que contém controles interativos para
+                enviar dados ao servidor.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">action</span>
+                <div class="descricao">URL para onde os dados serão enviados.</div>
+                <span class="atributo-elemento">method</span>
+                <div class="descricao">Método HTTP: <code>get</code> ou <code>post</code>.</div>
+                <span class="atributo-elemento">enctype</span>
+                <div class="descricao">Tipo de codificação de dados (ex.: <code>multipart/form-data</code> para upload
+                    de arquivos).</div>
+                <span class="atributo-elemento">target</span>
+                <div class="descricao">Onde exibir a resposta (<code>_self</code>, <code>_blank</code>, etc.).</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Ao precisar coletar e enviar dados do usuário via HTTP.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;form action="/submit" method="post"&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" name="nome"&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;button type="submit"&gt;Enviar&lt;/button&gt;<br>
+                &nbsp;&nbsp;&lt;/form&gt;
+                </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;input&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;input&gt; representa um controle de dados, como campo de texto, checkbox, rádio,
+                entre outros.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">type</span>
+                <div class="descricao">Tipo de controle (text, password, checkbox, radio, email, etc.).</div>
+                <span class="atributo-elemento">name</span>
+                <div class="descricao">Nome do controle no envio do formulário.</div>
+                <span class="atributo-elemento">value</span>
+                <div class="descricao">Valor inicial ou selecionado.</div>
+                <span class="atributo-elemento">placeholder</span>
+                <div class="descricao">Texto de dica quando vazio.</div>
+                <span class="atributo-elemento">required</span>
+                <div class="descricao">Indica que o campo é obrigatório.</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Para coletar dados dos usuários em formulários.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+            &nbsp;&nbsp;&lt;input type="email" name="email" placeholder="seu@exemplo.com" required&gt;
+        </code>
+            </div>
+        </div>
+
+        <div class="elemento">
+            <div class="nome-elemento">&lt;section&gt;</div>
+            <div class="descricao">
+                O elemento HTML &lt;section&gt; representa uma seção genérica de conteúdo, normalmente com um título
+                próprio, usada para agrupar temas relacionados.
+            </div>
+            <div class="atributos">
+                <h4>Atributos principais</h4>
+                <span class="atributo-elemento">id</span>
+                <div class="descricao">Identificador único para navegação ou estilos.</div>
+                <span class="atributo-elemento">class</span>
+                <div class="descricao">Classes para estilização ou seleção via script.</div>
+            </div>
+            <div class="quando-usar">
+                <h4>Quando usar:</h4>
+                <p>Para dividir a página em blocos temáticos, cada um com seu próprio título.</p>
+            </div>
+            <div class="exemplo">
+                <code>
+                &nbsp;&nbsp;&lt;section id="sobre"&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Sobre Nós&lt;/h3&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Texto descritivo...&lt;/p&gt;<br>
+                &nbsp;&nbsp;&lt;/section&gt;
+                </code>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <section id="css-section">
+        <h2>Herança CSS</h2>
+        <div class="elemento">
+            <div class="descricao">
+                <div class="atributos">
+                    <h3>O que é herança em CSS?</h3>
+                    <p>Herança é um mecanismo onde certas propriedades CSS, quando aplicadas a um elemento pai, são
+                        passadas para seus elementos filhos.</p>
+                    <h3>O que é propriedade?</h3>
+                    <p> Propriedade se refere a um dos atributos que definem o estilo de um elemento HTML — como color,
+                        font-size, border.</p>
+                    <p> Cada definição de propriedade do CSS diz se tal propriedade é herdada por padrão ("Inherited":
+                        sim)
+                        ou é não herdada por padrão ("Inherited": não). Isso controla o que ocorre quando nenhum valor é
+                        especificado para uma propriedade em um elemento. </p>
+                    <h3> Propriedades Herdadas Por Padrão</h3>
+                    <p> Quando nenhum valor de uma propriedade herdada foi especificado em um elemento, o elemento obtém
+                        o
+                        valor computado desta propriedade em seu elemento pai.</p>
+                    <p>Como <span class="atributo-elemento">font-family</span>, <span
+                            class="atributo-elemento">text-align</span>, entre outros.</p>
+                </div>
+
+                <div class="quando-usar">
+                    <p><span class="span-negrito">Exemplo:</span></p>
+                    <div class="exemplo">
+                        <code>
+                    &nbsp;p &lbrace;<br>
+                    &nbsp;&nbsp;color: green;<br>
+                    &nbsp;&rbrace;
+                </code>
+                    </div>
+                    <p> E o markup:</p>
+                    <div class="exemplo">
+                        <code>
+                     &nbsp;&nbsp;&lt;p&gt; Este é um parágrafo &lt;em&gt;enfatizado&lt;/em&gt; dentro dele.&lt;/p&gt;
+                    </code>
+                    </div>
+                    <p>As palavras "texto enfatizado" vão aparecer em verde, já que o elemento em herdou o valor da
+                        propriedade color do elemento p. Ele não obtém o valor inicial da propriedade (o qual é a cor
+                        usada
+                        pelo elemento raiz quando a página não especifica nenhuma cor).</p>
+                    <p> <span class="span-negrito">Nota:</span> A palavra-chave <span
+                            class="span-negrito">inherit</span>
+                        permite aos autores especificar explicitamente a herança. Ela funciona tanto em propriedades
+                        herdadas como não herdadas.</p>
+                </div>
+
+                <div class="atributos">
+                <h3> Propriedades não-herdadas </h3>
+                <p> Quando nenhum valor para uma propriedade não herdada é especificado em um elemento, o elemento
+                    obtém o valor inicial desta propriedade.</p>
+                <p> Como <span class="atributo-elemento">margin</span>, <span class="atributo-elemento">padding</span>,
+                    <span class="atributo-elemento">border</span>,
+                    entre outros.</p>
+                </div>
+
+                <div class="quando-usar">
+                    <p><span class="span-negrito">Exemplo:</span></p>
+                    <p> Um exemplo típico de uma propriedade não herdada é a propriedade border. Dadas as seguintes
+                    regras
+                    de estilo:</p>
+                
+                    <div class="exemplo">
+                        <code>
+                        &nbsp;p &lbrace;<br>
+                        &nbsp;&nbsp;border: medium solid;<br>
+                        &nbsp;&rbrace;
+                        </code>
+                    </div>
+                    
+                    <p> E o markup:</p>
+                    <div class="exemplo">
+                        <code>
+                        &nbsp;&nbsp;&lt;p&gt; Este é um parágrafo &lt;em&gt; enfatizado &lt;/em&gt; dentro dele.&lt;/p&gt;
+                        </code>
+                    </div>
+                <p> As palavras "texto enfatizado" não vão ter uma borda (já que o valor inicial de border-style é
+                    none).</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="sinalizador-important">
+        <h2>Sinalizador <span class="nome-elemento">!important</span></h2>
+        <div class="elemento">
+            <div class="atributos">
+                <div class="descricao">
+                    <h3>O que é?</h3>
+                    <p>É uma diretiva que ao ser adicionada ao final de uma declaração de propriedade, ele eleva essa
+                        declaração ao topo da cascata faznedo com que anule qualquer outra declaração para a mesma
+                        propriedade.</p>
+                </div>
+            </div>
+            <div class="quando-usar">
+                <p class="span-negrito"> Exemplo: </p>
+                <p> Você utiliza quando quiser deixar aquela propriedade acima de qualquer outra, ma o uso é perigoso e
+                    deve ser evitado.</p>
+                <div class="exemplo">
+                    <code>
+                    &nbsp;p &lbrace;<br>
+                    &nbsp;&nbsp;color: red !important;<br>
+                    &nbsp;&rbrace;
+                    </code>
+                </div>
+                <p> Seu resultado vai ser um parágrafo sempre vermelho independe se vier outra declaração colocando
+                    roxo, por exemplo.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
